@@ -1,0 +1,112 @@
+* {
+    font-family: "JetBrains Mono", "Symbols Nerd Font", sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    min-height: 0;
+    border: none;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+/* Base pill styling */
+#workspaces,
+#clock,
+#custom-notification,
+#language,
+#network,
+#bluetooth,
+#battery {
+    background-color: rgba(30, 30, 46, 0.85); /* Dark background */
+    color: #cdd6f4; /* Light text */
+    border-radius: 20px;
+    padding: 2px 16px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+/* Modules Left */
+#workspaces {
+    padding: 4px 8px;
+}
+
+#workspaces button {
+    color: #6c7086;
+    padding: 2px 8px;
+    margin: 0 2px;
+    border-radius: 14px;
+    transition: all 0.2s ease;
+}
+
+#workspaces button.active {
+    background-color: #cba6f7; /* Mauve/Purple */
+    color: #11111b; /* Dark text for contrast */
+}
+
+#workspaces button:hover {
+    background-color: rgba(203, 166, 247, 0.2);
+}
+
+/* Modules Center */
+#clock {
+    padding: 0 12px;
+}
+
+#custom-notification {
+    padding: 0 12px;
+    font-size: 16px;
+}
+
+/* Modules Right */
+#language {
+    background-color: rgba(49, 50, 68, 0.8);
+}
+
+#network {
+    background-color: #89b4fa; /* Blue */
+    color: #11111b;
+}
+
+#network.disconnected {
+    background-color: #f38ba8; /* Red */
+}
+
+#bluetooth {
+    background-color: #cba6f7; /* Purple */
+    color: #11111b;
+}
+
+#bluetooth.disconnected {
+    background-color: rgba(49, 50, 68, 0.8);
+    color: #cdd6f4;
+}
+
+#battery {
+    background-color: #a6e3a1; /* Green */
+    color: #11111b;
+}
+
+#battery.warning {
+    background-color: #f9e2af; /* Yellow */
+}
+
+#battery.critical {
+    background-color: #f38ba8; /* Red */
+}
+
+#battery.charging, #battery.plugged {
+    background-color: #a6e3a1;
+}
+
+#network.disabled,
+#network.disconnected {
+    background-color: rgba(49, 50, 68, 0.8);
+    color: #cdd6f4;
+}
+
+#bluetooth.disabled,
+#bluetooth.off {
+    background-color: rgba(49, 50, 68, 0.8);
+    color: #cdd6f4;
+}
